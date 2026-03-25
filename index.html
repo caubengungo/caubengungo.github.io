@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAW PT2</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body, html {
+            height: 100%;
+            width: 100%;
+            overflow: hidden; /* Prevents double scrollbars */
+            background-color: #000;
+        }
+
+        /* The Portfolio Button (Top Left) */
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000; /* Stays above everything */
+            padding: 10px 20px;
+            background-color: #ffffff;
+            color: #333;
+            text-decoration: none;
+            font-family: sans-serif;
+            font-weight: bold;
+            border-radius: 5px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+        .back-btn:hover {
+            background-color: #f0f0f0;
+            transform: translateY(-2px);
+        }
+
+        /* Full Screen Iframe */
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            z-index: 1; /* Layer beneath controls */
+        }
+
+        /* The Logo Overlay (Bottom Right) */
+        .logo-blocker {
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            z-index: 999; /* Higher than iframe, lower than back button */
+            width: 120px;   /* Cover the logo area */
+            height: 45px;   /* Cover the logo area */
+            
+            /* --- COLOR ADJUSTMENT --- */
+            /* Change this background-color to match your mind map background. 
+               The current #999 is a generic neutral grey matching your image. */
+            background-color: #999999; 
+            /* ------------------------- */
+            
+            border-top-left-radius: 4px; /* Slight blend */
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://vub4k4.github.io/" class="back-btn">← Back to Portfolio</a>
+
+    <div class="logo-blocker"></div>
+
+    <iframe 
+        src="https://app.xmind.com/embed/IjGfoEjI?sheet-id=34e508c5-955b-4ab0-93a2-94036e5eccd9" 
+        allow="fullscreen">
+    </iframe>
+
+</body>
+</html>
